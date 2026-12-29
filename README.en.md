@@ -2,7 +2,7 @@
 
 # Anisum
 
-<img src=".idea/icon.png" style="width: 128px; height: 128px" alt="Anisum Logo">
+<img src="docs/icon.png" style="width: 128px; height: 128px" alt="Anisum Logo">
 
 </div>
 
